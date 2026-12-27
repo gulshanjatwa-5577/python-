@@ -15,8 +15,6 @@ b = int(4)
 print(a)
 print(b)
 
-print(type(a))
-print(type(b))
 
 # type fun ka used:-
 c = "hello"
@@ -27,3 +25,9 @@ print(type(d))
 
 e = True
 print(type(e))
+
+f = 2+3j
+print(type(f))
+
+g = 5577
+print(type(g))
